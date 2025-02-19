@@ -3,7 +3,7 @@
 <html>
 <body>
 <!--StartFragment--><h2>브랜치 명</h2>
-<p><code>태그/#이슈번호-issue-template(예시, 케밥 케이스)</code></p>
+<p><code>[태그]-issue-template(예시, 케밥 케이스)</code></p>
 <h3>태그</h3>
 <p></p>
 <ul>
